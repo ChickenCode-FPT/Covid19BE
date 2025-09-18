@@ -1,0 +1,6 @@
+@ODataDeath_HostAddress = http://localhost:5177
+
+GET {{ODataDeath_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
